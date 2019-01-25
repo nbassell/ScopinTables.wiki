@@ -31,7 +31,6 @@
 | `city`            | string    | not null, indexed         |
 | `state`           | string    | not null                  |
 | `zip_code`        | string    | not null, indexed         |
-| `cuisine`         | string    | not null,                 |
 | `capacity`        | string    | not null,                 |
 | `phone_number`    | string    | not null,                 |
 | `opening_time`    | string    | not null, indexed         |
